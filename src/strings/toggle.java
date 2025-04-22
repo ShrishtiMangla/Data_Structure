@@ -18,7 +18,9 @@ public class toggle {
             s.setCharAt(i, dh);
             }
             else {
+               System.out.println("shshs");
                continue;
+
                 }
         }
         System.out.println(s);
