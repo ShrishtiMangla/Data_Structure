@@ -18,10 +18,8 @@ public class toggle {
             s.setCharAt(i, dh);
             }
             else {
-
                continue;
-
-                }
+            }
         }
         System.out.println(s);
         
