@@ -1,0 +1,32 @@
+package LinkedList;
+
+public class BasicsLL {
+    public static class Node{
+        int data;
+        Node next ;
+        Node(int data){
+            this.data = data;
+        }
+    }
+    public static void main(String[] args) {
+        Node a = new Node(1);
+        Node b = new Node(2);
+        Node c = new Node(3);
+        Node d = new Node(4);
+        Node e = new Node(5);
+    //1->2->3->4->5
+        a.next=b;
+        b.next=c;
+        c.next=d;
+        d.next=e;
+        Node head=a;
+        System.out.println(head.data);
+        //linkedlist
+        System.out.println("displaying LL");
+        while(head!=null){
+            System.out.print(head.data + "->" + " ");
+            head=head.next;
+        }
+
+    }
+}

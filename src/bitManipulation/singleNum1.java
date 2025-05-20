@@ -1,6 +1,6 @@
 package bitManipulation;
 
-public class singleNum {
+public class singleNum1 {
     public static void main(String[] args) {
         int[] nums = {4, 1, 2, 1, 2};
         int result = 0;
