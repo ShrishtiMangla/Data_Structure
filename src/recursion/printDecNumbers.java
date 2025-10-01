@@ -1,6 +1,6 @@
 package recursion;
 
-public class printNumbers {
+public class printDecNumbers {
     public static void print(int n){
         if(n==0){
             return;
@@ -12,6 +12,6 @@ public class printNumbers {
     public static void main(String[] args) {
         int n=10;
          print(n);
-        
+
     }
 }
