@@ -1,5 +1,5 @@
 package arrays;
-public class kadanesalgo {
+public class  kadanesalgo {
     
     public static int maxSubArray(int[] nums) {
         int max = Integer.MIN_VALUE;
